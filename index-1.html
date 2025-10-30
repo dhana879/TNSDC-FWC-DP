@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>My Portfolio</title>
+
+  <style>
+
+    /* ==== General Styles ==== */
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: "Poppins", sans-serif;
+
+    }
+
+    body {
+
+      background: #f5f5f5;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      background: #111;
+
+      color: #fff;
+
+      padding: 20px 0;
+
+      text-align: center;
+
+    }
+
+    header h1 {
+
+      font-size: 2.5rem;
+
+    }
+
+    nav {
+
+      margin-top: 10px;
+
+    }
+
+    nav a {
+
+      color: #fff;
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      font-weight: 500;
+
+    }
+
+    nav a:hover {
+
+      color: #ff9800;
+
+    }
+
+    section {
+
+      padding: 60px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      text-align: center;
+
+      margin-bottom: 30px;
+
+      font-size: 2rem;
+
+      color: #111;
+
+    }
+
+    /* ==== About Section ==== */
+
+    #about {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      justify-content: center;
+
+      gap: 20px;
+
+    }
+
+    #about img {
+
+      width: 200px;
+
+      height: 200px;
+
+      border-radius: 50%;
+
+      object-fit: cover;
+
+      border: 4px solid #ff9800;
+
+    }
+
+    #about p {
+
+      max-width: 500px;
+
+      text-align: center;
+
+    }
+
+    /* ==== Skills Section ==== */
+
+    .skills {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .skill {
+
+      background: #fff;
+
+      padding: 20px;
+
+      text-align: center;
+
+      border-radius: 10px;
+
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+
+      transition: 0.3s;
+
+    }
+
+    .skill:hover {
+
+      transform: translateY(-5px);
+
+      background: #ff9800;
+
+      color: #fff;
+
+    }
+
+    /* ==== Projects Section ==== */
+
+    .projects {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .project {
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+
+      transition: 0.3s;
+
+    }
+
+    .project:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    .project img {
+
+      width: 100%;
+
+      border-radius: 10px;
+
+      margin-bottom: 15px;
+
+    }
+
+    /* ==== Contact Section ==== */
+
+    #contact form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 15px;
+
+      max-width: 500px;
+
+      margin: auto;
+
+    }
+
+    input, textarea {
+
+      padding: 12px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 8px;
+
+    }
+
+    button {
+
+      padding: 12px;
+
+      border: none;
+
+      border-radius: 8px;
+
+      background: #111;
+
+      color: #fff;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: #ff9800;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      background: #111;
+
+      color: #fff;
+
+      padding: 15px;
+
+      margin-top: 30px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1>K.dhanlakshmi</h1>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <img src="https://via.placeholder.com/200" alt="Profile Picture" />
+
+    <p>Hello! I'm <strong>K.dhanlakshmi</strong>, a passionate developer who loves building modern and user-friendly websites.</p>
+
+  </section>
+
+  <!-- Skills -->
+
+  <section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill">HTML</div>
+
+      <div class="skill">CSS</div>
+
+      <div class="skill">JavaScript</div>
+
+      <div class="skill">Java</div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <div class="project">
+
+        <img src="https://via.placeholder.com/400x200" alt="Project 1">
+
+        <h3>Project 1</h3>
+
+        <p>A simple project using HTML and Css .</p>
+
+      </div>
+ 
+      <div class="project">
+
+        <img src="https://via.placeholder.com/400x200" alt="Project 2">
+
+        <h3>Project 2</h3>
+
+        <p>A web app using javascript for interactive.</p>
+ 
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="return sendMessage(event)">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="5" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>&copy; K.dhanlakshmi| All Rights Reserved</p>
+
+  </footer>
+
+  <!-- JavaScript -->
+
+  <script>
+
+    function sendMessage(event) {
+
+      event.preventDefault();
+
+      alert("Thank you! Your message has been sent.");
+
+      return false;
+
+    }
+
+  </script>
+
+</body>
+
+</html>
